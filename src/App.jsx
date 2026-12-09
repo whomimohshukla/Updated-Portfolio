@@ -563,6 +563,26 @@ function Skills() {
  * ------------------------------------------------------------------ */
 const PROJECTS = [
   {
+    title: "ApplyEmail",
+    category: "AI product",
+    status: "Live",
+    image: "/projects/applyemail.png",
+    body: "An agentic cold-email workspace: upload a resume, get ranked company matches with sources, find the decision-makers and their work emails, then send a personalized email and cover letter from Gmail with an automatic follow-up. Built with React, TypeScript, Node.js, PostgreSQL and Redis, with live research through TinyFish, Steel.dev and ContactOut, and AI writing through Gemini and OpenAI.",
+    tags: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "BullMQ",
+      "LangChain",
+      "Gemini",
+    ],
+    href: "https://applyemail.vercel.app",
+    repo: "https://github.com/whomimohshukla/ApplyEmail",
+  },
+  {
     title: "JestBest",
     category: "AI product",
     status: "Live",
