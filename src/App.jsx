@@ -620,6 +620,15 @@ const PROJECTS = [
     repo: "https://github.com/whomimohshukla/Savvy-UK",
   },
   {
+    title: "CF38 Beauty & Aesthetics Clinic",
+    category: "Freelance work",
+    status: "Concept",
+    image: "/projects/cf38.png",
+    body: "A luxury freelance website concept for CF38 Beauty & Aesthetics Clinic in Church Village — a gold, ivory and blush redesign with a searchable 75-treatment menu, 3-step booking flow, gift cards and a browser-local account area.",
+    tags: ["React", "Vite", "TypeScript", "React Router", "CSS"],
+    repo: "https://github.com/whomimohshukla/cf38-beauty-aesthetics",
+  },
+  {
     title: "BookMyBus",
     category: "Real-time",
     status: "Live",
@@ -745,15 +754,17 @@ function Projects() {
                 >
                   Source code
                 </a>
-                <a
-                  href={p.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`View ${p.title} live demo`}
-                  className="inline-block py-0.5 font-bold transition-colors hover:text-white max-sm:py-1.5"
-                >
-                  Live demo
-                </a>
+                {p.href && (
+                  <a
+                    href={p.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`View ${p.title} live demo`}
+                    className="inline-block py-0.5 font-bold transition-colors hover:text-white max-sm:py-1.5"
+                  >
+                    Live demo
+                  </a>
+                )}
               </div>
             </div>
           </div>
