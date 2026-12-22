@@ -622,10 +622,11 @@ const PROJECTS = [
   {
     title: "CF38 Beauty & Aesthetics Clinic",
     category: "Freelance work",
-    status: "Concept",
+    status: "Live",
     image: "/projects/cf38.png",
-    body: "A luxury freelance website concept for CF38 Beauty & Aesthetics Clinic in Church Village — a gold, ivory and blush redesign with a searchable 75-treatment menu, 3-step booking flow, gift cards and a browser-local account area.",
+    body: "A luxury freelance website for CF38 Beauty & Aesthetics Clinic in Church Village — a gold, ivory and blush redesign with a searchable 75-treatment menu, 3-step booking flow, gift cards and a browser-local account area.",
     tags: ["React", "Vite", "TypeScript", "React Router", "CSS"],
+    href: "https://cf38-beauty-aesthetics.vercel.app/",
     repo: "https://github.com/whomimohshukla/cf38-beauty-aesthetics",
   },
   {
